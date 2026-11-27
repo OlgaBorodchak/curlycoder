@@ -52,6 +52,7 @@
   gap: var(--space-4);
   background-color: var(--color-bg-raised);
   padding: var(--space-5);
+  border: var(--color-border) 1px solid;
   border-radius: var(--border-radius-sm);
 }
 
@@ -168,6 +169,10 @@
   .project-tags {
     grid-column: 2;
     justify-content: flex-start;
+  }
+
+  .about-stats {
+    flex-direction: column;
   }
 }
 
