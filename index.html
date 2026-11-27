@@ -91,40 +91,6 @@
         </div>
       </div>
     </section>
-    <section id="about" class="about">
-      <div class="container about-grid">
-        <div class="section-header">
-          <div class="section-eyebrow">
-            <span class="section-eyebrow-dot" aria-hidden="true"></span>
-            <span class="section-eyebrow-text">About me</span>
-          </div>
-          <h2 class="section-heading fade-in-left">
-            From curiosity to <span class="accent-text">code</span>
-          </h2>
-        </div>
-        <div class="about-layout">
-          <div class="about-photo-wrap">
-            <img class="about-photo" src="./src/assets/images/olga-portrait.jpg" alt="Olga Borodchak, Front-End Developer">
-          </div>
-          <div class="about-content">
-            <p class="about-text">
-              Started learning to code in 2022 and haven’t stopped since. 
-              What began with building a Shopify store became a deliberate choice: frontend. 
-              Today I build fast, accessible, carefully crafted interfaces.
-            </p>
-            <p class="about-text">
-              Based in Toronto, I work independently with clients who need a
-              developer who cares about the details — clean code, accessible
-              design, and products that actually solve problems. When I'm not
-              coding, you'll find me on a trail along the Humber River.
-            </p>
-            <a href="/olga-borodchak-resume.pdf" class="about-stat-value about-stat-link" download aria-label="Download Olga Borodchak's resume as PDF">
-              Download Resume
-            </a>
-          </div>  
-        </div>
-      </div>
-    </section>
     <section id="skills" class="skills">
       <div class="container">
         <div>
@@ -232,70 +198,88 @@
               <a class="project-link" href="https://sinostar.at/" target="_blank" rel="noopener">Live ↗</a>
             </div>
           </li>
-          <li class="project-row">
-            <span class="project-num" aria-hidden="true">04</span>
-            <div class="project-info">
-              <span class="project-name">Tip Calculator</span>
-              <span class="project-desc">React app that splits tips per person with live calculation and validation · Frontend Mentor challenge</span>
-            </div>
-            <ul class="project-tags">
-              <li class="project-tag">React</li>
-              <li class="project-tag">Vite</li>
-              <li class="project-tag">CSS</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://olgaborodchak.github.io/tip-calculator-app-react/" target="_blank" rel="noopener">Live ↗</a>
-              <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/tip-calculator-app-react" target="_blank" rel="noopener">Code</a>
-            </div>
-          </li>
-          <li class="project-row">
-            <span class="project-num" aria-hidden="true">05</span>
-            <div class="project-info">
-              <span class="project-name">Weather App</span>
-              <span class="project-desc">Real-time weather with geolocation and dynamic backgrounds via OpenWeather API · Frontend Mentor challenge</span>
-            </div>
-            <ul class="project-tags">
-              <li class="project-tag">JavaScript</li>
-              <li class="project-tag">API</li>
-              <li class="project-tag">CSS</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://olgaborodchak.github.io/weather-app-vite/" target="_blank" rel="noopener">Live ↗</a>
-              <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/weather-app-vite.git" target="_blank" rel="noopener">Code</a>
-            </div>
-          </li>
-          <li class="project-row">
-            <span class="project-num" aria-hidden="true">06</span>
-            <div class="project-info">
-              <span class="project-name">Todo App</span>
-              <span class="project-desc">Task manager built with Vite and ES modules, and CSS custom properties · Frontend Mentor challenge</span>
-            </div>
-            <ul class="project-tags">
-              <li class="project-tag">JavaScript</li>
-              <li class="project-tag">Vite</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://olgaborodchak.github.io/to-do-app-vite/" target="_blank" rel="noopener">Live ↗</a>
-              <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/to-do-app-vite.git" target="_blank" rel="noopener">Code</a>
-            </div>
-          </li>
-          <li class="project-row">
-            <span class="project-num" aria-hidden="true">07</span>
-            <div class="project-info">
-              <span class="project-name">Countdown Timer</span>
-              <span class="project-desc">Vanilla JS · DOM manipulation · Frontend Mentor challenge</span>
-            </div>
-            <ul class="project-tags">
-              <li class="project-tag">HTML</li>
-              <li class="project-tag">CSS</li>
-              <li class="project-tag">JavaScript</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://olgaborodchak.github.io/Countdown-Timer/" target="_blank" rel="noopener">Live ↗</a>
-              <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/Countdown-Timer.git" target="_blank" rel="noopener">Code</a>
-            </div>
-          </li>
         </ol>
+        <div class="practice-projects-container">
+          <h2 class="section-heading fade-in-left">
+            Practice <span class="accent-text">projects</span>
+          </h2>
+          <ul class="project-grid">
+            <li class="project-card">
+              <div class="project-info">
+                <span class="project-name">Tip Calculator</span>
+                <span class="project-desc">React app that splits tips per person with live calculation and validation</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="https://olgaborodchak.github.io/tip-calculator-app-react/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/tip-calculator-app-react" target="_blank" rel="noopener">Code</a>
+              </div>
+            </li>
+            <li class="project-card">
+              <div class="project-info">
+                <span class="project-name">Weather App</span>
+                <span class="project-desc">Real-time weather with geolocation and dynamic backgrounds via OpenWeather API</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="https://olgaborodchak.github.io/weather-app-vite/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/weather-app-vite.git" target="_blank" rel="noopener">Code</a>
+              </div>
+            </li>
+            <li class="project-card">
+              <div class="project-info">
+                <span class="project-name">Todo App</span>
+                <span class="project-desc">Task manager built with Vite and ES modules, and CSS custom properties</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="https://olgaborodchak.github.io/to-do-app-vite/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/to-do-app-vite.git" target="_blank" rel="noopener">Code</a>
+              </div>
+            </li>
+            <li class="project-card">
+              <div class="project-info">
+                <span class="project-name">Countdown Timer</span>
+                <span class="project-desc">Interactive countdown tool with zero-dependency DOM manipulation and synchronized timer intervals</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="https://olgaborodchak.github.io/Countdown-Timer/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="project-link project-link-muted" href="https://github.com/OlgaBorodchak/Countdown-Timer.git" target="_blank" rel="noopener">Code</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-dot" aria-hidden="true"></span>
+            <span class="section-eyebrow-text">About me</span>
+          </div>
+          <h2 class="section-heading fade-in-left">
+            From curiosity to <span class="accent-text">code</span>
+          </h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-photo-wrap">
+            <img class="about-photo" src="./src/assets/images/olga-portrait.jpg" alt="Olga Borodchak, Front-End Developer">
+          </div>
+          <div class="about-content">
+            <p class="about-text">
+              Started learning to code in 2022 and haven’t stopped since. 
+              What began with building a Shopify store became a deliberate choice: frontend. 
+              Today I build fast, accessible, carefully crafted interfaces.
+            </p>
+            <p class="about-text">
+              Based in Toronto, I work independently with clients who need a
+              developer who cares about the details — clean code, accessible
+              design, and products that actually solve problems. When I'm not
+              coding, you'll find me on a trail along the Humber River.
+            </p>
+            <a href="/olga-borodchak-resume.pdf" class="about-stat-value about-stat-link" download aria-label="Download Olga Borodchak's resume as PDF">
+              Download Resume
+            </a>
+          </div>  
+        </div>
       </div>
     </section>
     <section id="contact" class="contact">

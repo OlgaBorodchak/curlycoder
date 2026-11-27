@@ -7,6 +7,16 @@
   flex-direction: column;
 }
 
+.practice-projects-container {
+  margin-top: var(--space-9);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
 .project-row {
   display: grid;
   grid-template-columns: 40px 1fr auto auto;
@@ -36,6 +46,15 @@
   color: var(--color-text-primary);
 }
 
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background-color: var(--color-bg-raised);
+  padding: var(--space-5);
+  border-radius: var(--border-radius-sm);
+}
+
 .project-num {
   font-family: var(--font-display);
   font-size: var(--text-sm);
@@ -47,7 +66,7 @@
 .project-info {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--space-4);
 }
 
 .project-name {
