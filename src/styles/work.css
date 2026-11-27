@@ -32,17 +32,17 @@
 }
 
 .project-row:hover,
-.project-row:focus-visible {
-  background: rgba(255, 255, 255, 0.02);
+.project-row:has(:focus-visible) {
+  background: var(--color-row-hover);
 }
 
 .project-row:hover .project-num,
-.project-row:focus-visible .project-num {
+.project-row:has(:focus-visible) .project-num {
   color: var(--color-accent);
 }
 
 .project-row:hover .project-name,
-.project-row:focus-visible .project-name {
+.project-row:has(:focus-visible) .project-name {
   color: var(--color-text-primary);
 }
 

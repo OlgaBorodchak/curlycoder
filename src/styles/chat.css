@@ -108,7 +108,6 @@
 
 .chat-messages {
   padding: 1em;
-  overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 0.5em;

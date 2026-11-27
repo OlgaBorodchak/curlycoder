@@ -73,10 +73,6 @@
   color: var(--color-text-primary);
 }
 
-.contact-input-caret {
-  caret-color: var(--color-accent);
-}
-
 .contact-input:focus,
 .contact-textarea:focus {
   outline: none;

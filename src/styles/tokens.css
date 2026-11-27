@@ -16,6 +16,7 @@
   --color-btn-ghost-border: #474747;
 
   --color-border: #474747;
+  --color-row-hover: #ffffff0a;
 
   --font-display: 'Syne', sans-serif; /* headlines only */
   --font-body: 'Montserrat', sans-serif; /* everything else */
@@ -75,4 +76,5 @@
   --color-btn-ghost-border: #c9c3b7;
 
   --color-border: #c9c3b7;
+  --color-row-hover: #f5f2ee;
 }
