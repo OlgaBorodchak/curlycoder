@@ -18,6 +18,7 @@ export function initChat() {
   const { signal } = controller
 
   let socket = null
+  let connectionErrorShown = false
   let connecting = false
   let welcomed = false
 
@@ -63,7 +64,13 @@ export function initChat() {
         addMessage(message, 'error')
       })
 
+      socket.on('connect', () => {
+        connectionErrorShown = false
+      })
+
       socket.on('connect_error', () => {
+        if (connectionErrorShown) return
+        connectionErrorShown = true
         addMessage(
           'Unable to connect to the chat. Please try again later.',
           'error',

@@ -29,7 +29,7 @@
 }
 
 .chat-toggle:focus-visible {
-  outline: 2px solid hsl(0, 22%, 93%);
+  outline: 2px solid var(--color-text-primary);
   outline-offset: 3px;
 }
 
@@ -56,7 +56,7 @@
   display: flex;
   flex-direction: column;
   background: var(--color-bg);
-  color: hsl(38, 21%, 93%);
+  color: var(--color-text-primary);
   border: 1px solid var(--color-border);
   border-radius: 1em;
   overflow: hidden;
@@ -98,7 +98,7 @@
 
 .chat-title span {
   font-size: 0.8rem;
-  color: #c9c5bf;
+  color: var(--color-text-muted);
 }
 
 .chat-close {
@@ -133,12 +133,12 @@
 .chat-msg--owner {
   align-self: flex-start;
   background: var(--color-text-primary);
-  color: #363636;
+  color: var(--color-bg);
 }
 
 .chat-msg--error {
   align-self: center;
-  color: hsl(346, 100%, 85%);
+  color: var(--color-accent-soft);
 }
 
 .chat-form {
