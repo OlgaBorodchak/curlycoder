@@ -1,5 +1,3 @@
-import { io } from 'socket.io-client'
-
 export function initChat() {
   const toggle = document.getElementById('chat-toggle')
   const panel = document.getElementById('chat-panel')
@@ -20,6 +18,7 @@ export function initChat() {
   const { signal } = controller
 
   let socket = null
+  let connecting = false
   let welcomed = false
 
   // Add a message to the chat
@@ -34,34 +33,47 @@ export function initChat() {
   }
 
   // Connect to the chat server
-  const connect = () => {
-    if (socket) return
+  const connect = async () => {
+    if (socket || connecting) return
+    connecting = true
 
-    socket = io(CHAT_URL, {
-      reconnection: true,
-      reconnectionAttempts: 5,
-      reconnectionDelay: 1000,
-    })
+    try {
+      // Load socket.io only when the chat is opened, so it stays out of the main bundle
+      const { io } = await import('socket.io-client')
 
-    socket.on('owner:message', (text) => {
-      addMessage(text, 'owner')
+      // The chat was torn down while the library was loading
+      if (signal.aborted) return
 
-      if (panel.hidden) {
-        badge.hidden = false
-        toggle.setAttribute('aria-label', 'Chat with Olga (new reply)')
-      }
-    })
+      socket = io(CHAT_URL, {
+        reconnection: true,
+        reconnectionAttempts: 5,
+        reconnectionDelay: 1000,
+      })
 
-    socket.on('chat:error', (message) => {
-      addMessage(message, 'error')
-    })
+      socket.on('owner:message', (text) => {
+        addMessage(text, 'owner')
 
-    socket.on('connect_error', () => {
-      addMessage(
-        'Unable to connect to the chat. Please try again later.',
-        'error',
-      )
-    })
+        if (panel.hidden) {
+          badge.hidden = false
+          toggle.setAttribute('aria-label', 'Chat with Olga (new reply)')
+        }
+      })
+
+      socket.on('chat:error', (message) => {
+        addMessage(message, 'error')
+      })
+
+      socket.on('connect_error', () => {
+        addMessage(
+          'Unable to connect to the chat. Please try again later.',
+          'error',
+        )
+      })
+    } catch {
+      addMessage('Unable to load the chat. Please try again later.', 'error')
+    } finally {
+      connecting = false
+    }
   }
 
   // Open the chat panel

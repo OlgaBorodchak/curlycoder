@@ -1,6 +1,6 @@
+@import './reset.css';
 @import './tokens.css';
 @import './base.css';
-@import './reset.css';
 
 @import './navbar.css';
 @import './banner.css';
