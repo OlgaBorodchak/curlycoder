@@ -3,6 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme')
+      const prefersLight = matchMedia('(prefers-color-scheme: light)').matches
+      document.documentElement.dataset.theme =
+        saved || (prefersLight ? 'light' : 'dark')
+    } catch {
+      document.documentElement.dataset.theme = 'dark'
+    }
+  </script>
   <meta name="description" content="Olga Borodchak is a front-end web developer based in Toronto, Canada, available for freelance projects. Specializing in modern, accessible, performant websites.">
   <meta name="author" content="Olga Borodchak">
   <title>Olga Borodchak | Front-End Developer</title>

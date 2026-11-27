@@ -1,18 +1,19 @@
-export function switchTheme () {
-
+export function switchTheme() {
   const themeToggle = document.querySelector('#theme-toggle')
+  if (!themeToggle) return
+
   const root = document.documentElement
-  
-  const savedTheme = localStorage.getItem('theme') || 'dark'
-  
-  root.dataset.theme = savedTheme
-  
-  themeToggle.checked = savedTheme === 'light'
-  
+
+  themeToggle.checked = root.dataset.theme === 'light'
+
   themeToggle.addEventListener('change', () => {
-    const theme = themeToggle.checked ? 'light': 'dark'
+    const theme = themeToggle.checked ? 'light' : 'dark'
     root.dataset.theme = theme
-    
-    localStorage.setItem('theme', theme)
+
+    try {
+      localStorage.setItem('theme', theme)
+    } catch {
+      // Storage unavailable: the theme still applies for this visit
+    }
   })
 }
