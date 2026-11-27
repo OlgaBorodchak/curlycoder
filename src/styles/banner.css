@@ -114,22 +114,20 @@
 
 .banner-glow {
   position: absolute;
+  top: 0;
+  left: 0;
   border-radius: 50%;
   pointer-events: none;
-  will-change: left, top;
+  will-change: transform;
 }
 
 .banner-glow-1 {
-  top: 0;
-  right: 70%;
   width: clamp(180px, 25vw, 360px);
   height: clamp(180px, 25vw, 360px);
   background: #e8175d18;
 }
 
 .banner-glow-2 {
-  bottom: 60%;
-  left: 5%;
   width: clamp(120px, 18vw, 260px);
   height: clamp(120px, 18vw, 260px);
   background: #cc527a12;

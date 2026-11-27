@@ -4,6 +4,9 @@ import SplitType from 'split-type'
 
 gsap.registerPlugin(ScrollTrigger)
 
+const prefersReducedMotion = () =>
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
 export function footerAnimation() {
   const icons = document.querySelectorAll('.vertical-slider-track .svg')
   if (!icons.length) return
@@ -12,6 +15,8 @@ export function footerAnimation() {
 
   gsap.set(icons, { autoAlpha: 0, y: 18 })
   gsap.set(icons[0], { autoAlpha: 1, y: 0 })
+
+  if (prefersReducedMotion()) return
 
   setInterval(() => {
     const next = (current + 1) % icons.length
@@ -33,12 +38,17 @@ export function bannerGlowAnimation() {
   const glows = document.querySelectorAll('.banner-glow')
   if (!banner || !glows.length) return
 
-  const prefersReducedMotion = window.matchMedia(
-    '(prefers-reduced-motion: reduce)',
-  ).matches
-  if (prefersReducedMotion) return
+  if (prefersReducedMotion()) return
 
-  glows.forEach((glow) => moveRandomly(glow, banner))
+  glows.forEach((glow) => {
+    const bounds = banner.getBoundingClientRect()
+    const rect = glow.getBoundingClientRect()
+    gsap.set(glow, {
+      x: gsap.utils.random(0, Math.max(bounds.width - rect.width, 0)),
+      y: gsap.utils.random(0, Math.max(bounds.height - rect.height, 0)),
+    })
+    moveRandomly(glow, banner)
+  })
 }
 
 function moveRandomly(el, container) {
@@ -52,8 +62,8 @@ function moveRandomly(el, container) {
   const y = gsap.utils.random(0, Math.max(maxY, 0))
 
   gsap.to(el, {
-    left: x,
-    top: y,
+    x,
+    y,
     duration: gsap.utils.random(6, 10),
     ease: 'sine.inOut',
     onComplete: () => moveRandomly(el, container),
@@ -65,11 +75,7 @@ export function headlineRevealAnimation() {
 
   if (!headline) return
 
-  const prefersReducedMotion = window.matchMedia(
-    '(prefers-reduced-motion: reduce)',
-  ).matches
-
-  if (prefersReducedMotion) return
+  if (prefersReducedMotion()) return
 
   const visualHeadline = headline.querySelector('[aria-hidden="true"]')
 
@@ -93,10 +99,7 @@ export function headingsRevealAnimation() {
   const headings = gsap.utils.toArray('.fade-in-left')
   if (!headings.length) return
 
-  const prefersReducedMotion = window.matchMedia(
-    '(prefers-reduced-motion: reduce)',
-  ).matches
-  if (prefersReducedMotion) return
+  if (prefersReducedMotion()) return
 
   headings.forEach((heading) => {
     gsap.from(heading, {
