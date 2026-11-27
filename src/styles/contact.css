@@ -123,8 +123,8 @@
 
 .contact-submit:hover,
 .contact-submit:focus-visible {
-  background-color: var(--color-accent-soft);
-  border-color: var(--color-accent-soft);
+  background-color: var(--color-btn-primary-hover);
+  border-color: var(--color-btn-primary-hover);
 }
 
 .contact-submit:disabled {

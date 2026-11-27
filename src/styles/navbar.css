@@ -48,7 +48,7 @@
 
 .nav-link-cta:hover,
 .nav-link-cta:focus-visible {
-  background-color: var(--color-accent);
+  background-color: var(--color-btn-primary-hover);
   color: var(--color-btn-primary-text);
 }
 
