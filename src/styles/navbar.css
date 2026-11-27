@@ -109,7 +109,7 @@ header {
   }
 
   .nav-list.is-open {
-    height: 100vh;
+    height: calc(100dvh - var(--navbar-height));
     opacity: 1;
     visibility: visible;
     transform: translateY(0);

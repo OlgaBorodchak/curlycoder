@@ -134,7 +134,7 @@
 }
 
 @media (max-width: 480px) {
-  .about-stats {
+  .banner-stats {
     flex-direction: column;
   }
 }
