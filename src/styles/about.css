@@ -61,11 +61,6 @@
   color: var(--color-accent-soft);
 }
 
-.about-stat-link:hover,
-.about-stat-link:focus-visible {
-  color: var(--color-accent-soft);
-}
-
 @media (max-width: 768px) {
   .about-layout {
     grid-template-columns: 1fr;

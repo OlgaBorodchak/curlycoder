@@ -38,10 +38,6 @@ header {
   color: var(--color-text-primary);
 }
 
-.nav-link[aria-current='page'] {
-  color: var(--color-text-primary);
-}
-
 .nav-link-cta {
   color: var(--color-accent-soft);
   border: 0.5px solid var(--color-accent);
