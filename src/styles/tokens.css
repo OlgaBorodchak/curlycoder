@@ -20,6 +20,9 @@
   --color-border: #474747;
   --color-row-hover: #ffffff0a;
 
+  --color-success: #97c459;
+  --color-success-border: #639922;
+
   --font-display: 'Syne', sans-serif;
   --font-body: 'Montserrat', sans-serif;
 
@@ -78,4 +81,6 @@
 
   --color-border: #c9c3b7;
   --color-row-hover: #f5f2ee;
+
+  --color-success: #3b6d11;
 }

@@ -145,8 +145,8 @@
 }
 
 .contact-status-success {
-  color: #97c459;
-  border-color: #639922;
+  color: var(--color-success);
+  border-color: var(--color-success-border);
   background-color: rgba(151, 196, 89, 0.08);
 }
 
