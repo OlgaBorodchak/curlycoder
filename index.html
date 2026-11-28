@@ -35,12 +35,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-QWJ9SG5DZY"></script>
   <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
 
-  gtag('config', 'G-QWJ9SG5DZY');
-</script>
+    // Analytics stays off until the visitor accepts the cookie banner
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+    });
+    try {
+      if (localStorage.getItem('analytics-consent') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch {}
+
+    gtag('js', new Date());
+    gtag('config', 'G-QWJ9SG5DZY');
+  </script>
 </head>
 <body>
   <header>
@@ -420,6 +433,16 @@
         <button type="submit" class="chat-send">Send</button>
       </form>
     </section>
+  </div>
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
+    <p class="cookie-text">
+      This site uses Google Analytics cookies to understand how visitors use it.
+      The site works the same whether you accept or not.
+    </p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn cookie-btn-decline" data-consent="denied">Decline</button>
+      <button type="button" class="cookie-btn cookie-btn-accept" data-consent="granted">Accept</button>
+    </div>
   </div>
 </body>
 </html>

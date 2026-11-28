@@ -10,6 +10,7 @@ import {
 } from './animations.js'
 import { initChat } from './chat.js'
 import { switchTheme } from './switch.js'
+import { initConsent } from './consent.js'
 
 initNavbar()
 initContactForm()
@@ -19,3 +20,4 @@ headlineRevealAnimation()
 headingsRevealAnimation()
 initChat()
 switchTheme()
+initConsent()
