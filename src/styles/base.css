@@ -71,6 +71,54 @@ section[id] {
   color: var(--color-accent);
 }
 
+/* Pink text below 24px: bright pink fails contrast in the dark theme */
+.accent-text-small {
+  color: var(--color-accent-text);
+}
+
+/* Text links: a pink underline grows from left to right on hover and keyboard focus */
+.nav-link:not(.nav-link-cta),
+.service-link,
+.project-link:not(.project-link-live),
+.about-resume-link,
+.contact-email,
+.footer-top {
+  padding-bottom: 4px;
+  background-image: linear-gradient(var(--color-accent), var(--color-accent));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;
+  transition:
+    background-size 0.3s ease,
+    color 150ms ease;
+}
+
+.nav-link:not(.nav-link-cta):hover,
+.nav-link:not(.nav-link-cta):focus-visible,
+.service-link:hover,
+.service-link:focus-visible,
+.project-link:not(.project-link-live):hover,
+.project-link:not(.project-link-live):focus-visible,
+.about-resume-link:hover,
+.about-resume-link:focus-visible,
+.contact-email:hover,
+.contact-email:focus-visible,
+.footer-top:hover,
+.footer-top:focus-visible {
+  background-size: 100% 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-link:not(.nav-link-cta),
+  .service-link,
+  .project-link:not(.project-link-live),
+  .about-resume-link,
+  .contact-email,
+  .footer-top {
+    transition: none;
+  }
+}
+
 .custom-input-caret {
   caret-color: var(--color-accent);
 }

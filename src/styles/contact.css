@@ -87,7 +87,7 @@
 .contact-error {
   display: none;
   font-size: var(--text-xs);
-  color: var(--color-accent-soft);
+  color: var(--color-error);
   min-height: 1em;
 }
 
@@ -151,7 +151,7 @@
 }
 
 .contact-status-error {
-  color: var(--color-accent-soft);
+  color: var(--color-error);
   border-color: var(--color-accent);
   background-color: rgba(232, 23, 93, 0.08);
 }

@@ -49,6 +49,11 @@ header {
   color: var(--color-accent);
 }
 
+/* Footer logo is small text, so bright pink fails contrast there */
+.footer-logo .logo-accent {
+  color: var(--color-accent-text);
+}
+
 .nav-list {
   display: flex;
   gap: var(--space-8);
@@ -59,7 +64,6 @@ header {
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
   color: var(--color-text-muted);
-  transition: color 150ms ease;
 }
 
 .nav-link:hover,

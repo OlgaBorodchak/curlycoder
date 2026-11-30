@@ -114,6 +114,7 @@
 
 .project-links {
   display: flex;
+  align-items: center;
   gap: var(--space-4);
   flex-shrink: 0;
 }
@@ -123,13 +124,23 @@
   font-weight: 600;
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   white-space: nowrap;
 }
 
-.project-link:hover,
-.project-link:focus-visible {
-  text-decoration: underline;
+/* Main action of a project: white on pink passes contrast in both themes */
+.project-link-live {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
+  border-radius: var(--border-radius-sm);
+  transition: background-color 0.2s;
+}
+
+.project-link-live:hover,
+.project-link-live:focus-visible {
+  background-color: var(--color-btn-primary-hover);
 }
 
 .project-link-muted {
@@ -179,7 +190,8 @@
 @media (prefers-reduced-motion: reduce) {
   .project-row,
   .project-num,
-  .project-name {
+  .project-name,
+  .project-link-live {
     transition: none;
   }
 }
