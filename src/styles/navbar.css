@@ -15,9 +15,38 @@ header {
   background-color: var(--color-bg);
 }
 
+.nav-logo,
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  text-decoration: none;
+}
+
 .nav-logo img {
-  height: 52px;
+  height: 44px;
   width: auto;
+}
+
+.footer-logo img {
+  height: 28px;
+  width: auto;
+}
+
+.logo-text {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-xl);
+  line-height: 1;
+  color: var(--color-text-primary);
+}
+
+.footer-logo .logo-text {
+  font-size: var(--text-base);
+}
+
+.logo-accent {
+  color: var(--color-accent);
 }
 
 .nav-list {
