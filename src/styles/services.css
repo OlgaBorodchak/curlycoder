@@ -45,7 +45,6 @@
   gap: var(--space-3);
   padding: var(--space-6);
   background-color: var(--color-bg-raised);
-  border: 1px solid var(--color-border);
   border-radius: var(--border-radius-md);
 }
 
@@ -57,7 +56,6 @@
 }
 
 .service-title {
-  /* Never below 19.2px bold (large text), so the pink accent passes 3:1 */
   font-size: max(var(--text-lg), 1.2rem);
   font-weight: 800;
   line-height: 1.2;
@@ -187,7 +185,6 @@
 }
 
 .services-why-title {
-  /* Never below 19.2px bold (large text), so the pink accent passes 3:1 */
   font-size: max(var(--text-lg), 1.2rem);
   font-weight: 800;
   line-height: 1.2;

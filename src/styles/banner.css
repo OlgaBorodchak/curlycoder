@@ -128,7 +128,6 @@
   padding: var(--space-8);
   background-color: var(--color-bg-raised);
   margin-top: var(--space-12);
-  border: var(--color-border) 1px solid;
 }
 
 .banner-stat-value {

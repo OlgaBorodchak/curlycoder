@@ -52,7 +52,6 @@
   gap: var(--space-4);
   background-color: var(--color-bg-raised);
   padding: var(--space-5);
-  border: var(--color-border) 1px solid;
   border-radius: var(--border-radius-sm);
 }
 
@@ -128,7 +127,6 @@
   white-space: nowrap;
 }
 
-/* Main action of a project: white on pink passes contrast in both themes */
 .project-link-live {
   display: inline-block;
   padding: var(--space-1) var(--space-3);
