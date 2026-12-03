@@ -127,6 +127,7 @@
   gap: var(--space-10);
   padding: var(--space-8);
   background-color: var(--color-bg-raised);
+  border: 1px solid var(--color-card-border);
   margin-top: var(--space-12);
 }
 
