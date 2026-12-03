@@ -76,7 +76,6 @@
   }
 }
 
-/* Narrow screens: full width, above the chat button */
 @media (max-width: 560px) {
   .cookie-banner {
     right: max(1.25em, env(safe-area-inset-right));

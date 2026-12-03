@@ -71,12 +71,10 @@ section[id] {
   color: var(--color-accent);
 }
 
-/* Pink text below 24px: bright pink fails contrast in the dark theme */
 .accent-text-small {
   color: var(--color-accent-text);
 }
 
-/* Text links: a pink underline grows from left to right on hover and keyboard focus */
 .nav-link:not(.nav-link-cta),
 .service-link,
 .project-link:not(.project-link-live),

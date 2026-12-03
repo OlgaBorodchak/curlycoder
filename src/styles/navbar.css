@@ -49,7 +49,6 @@ header {
   color: var(--color-accent);
 }
 
-/* Footer logo is small text, so bright pink fails contrast there */
 .footer-logo .logo-accent {
   color: var(--color-accent-text);
 }

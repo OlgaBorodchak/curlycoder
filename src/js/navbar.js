@@ -22,7 +22,6 @@ export function initNavbar() {
     setOpen(!navList.classList.contains('is-open'))
   })
 
-  // Close after choosing a section (the theme switch keeps the menu open)
   navList.querySelectorAll('.nav-link').forEach((link) => {
     link.addEventListener('click', () => setOpen(false))
   })

@@ -12,8 +12,6 @@ export function switchTheme() {
 
     try {
       localStorage.setItem('theme', theme)
-    } catch {
-      // Storage unavailable: the theme still applies for this visit
-    }
+    } catch {}
   })
 }

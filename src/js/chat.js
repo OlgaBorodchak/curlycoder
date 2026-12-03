@@ -39,10 +39,8 @@ export function initChat() {
     connecting = true
 
     try {
-      // Load socket.io only when the chat is opened, so it stays out of the main bundle
       const { io } = await import('socket.io-client')
 
-      // The chat was torn down while the library was loading
       if (signal.aborted) return
 
       socket = io(CHAT_URL, {

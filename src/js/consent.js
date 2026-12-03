@@ -1,4 +1,3 @@
-// Must match the key read by the consent script in <head> (index.html)
 const STORAGE_KEY = 'analytics-consent'
 
 export function initConsent() {
@@ -8,11 +7,8 @@ export function initConsent() {
   let saved = null
   try {
     saved = localStorage.getItem(STORAGE_KEY)
-  } catch {
-    // Storage unavailable: ask on every visit, analytics stays off
-  }
+  } catch {}
 
-  // The visitor already chose; <head> has applied it
   if (saved === 'granted' || saved === 'denied') return
 
   banner.hidden = false
@@ -29,9 +25,7 @@ export function initConsent() {
 
     try {
       localStorage.setItem(STORAGE_KEY, choice)
-    } catch {
-      // Choice applies for this visit only
-    }
+    } catch {}
 
     banner.hidden = true
   })

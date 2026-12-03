@@ -133,7 +133,6 @@
 
 .banner-stat-value {
   font-family: var(--font-display);
-  /* At least 19.2px bold counts as large text, so the bright pink passes 3:1 */
   font-size: max(var(--text-lg), 1.2rem);
   font-weight: 800;
   color: var(--color-accent);
